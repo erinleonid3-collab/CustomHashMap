@@ -7,4 +7,5 @@ public interface CustomMap<K, V> {
     V remove(K key);
 
     V put(K key, V value);
+    int size();
 }
